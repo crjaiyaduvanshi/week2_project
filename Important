@@ -1,0 +1,22 @@
+# Week 2: Data cleaning script - Remove duplicates and filter data
+week2_script = '''
+# Data Cleaning: remove duplicates and filter values
+
+data = [1, 2, 2, 3, 4, 4, 5, 6, 7, 7]
+print("Original data:", data)
+
+# Remove duplicates
+cleaned_data = list(set(data))
+print("After removing duplicates:", cleaned_data)
+
+# Filter data: keep only values greater than 3
+filtered_data = [x for x in cleaned_data if x > 3]
+print("Filtered data (greater than 3):", filtered_data)
+'''
+
+# Writing the scripts into files
+with open("week1_project.py", "w") as f1:
+    f1.write(week1_script)
+
+with open("week2_project.py", "w") as f2:
+    f2.write(week2_script)  
